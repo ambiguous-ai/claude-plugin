@@ -49,6 +49,11 @@ resubmit after a lost response.
 Your setup message gives you a one-time setup code (`ahc_…`) for one account and workspace.
 Never print it in a report, a log or a file other than the command below.
 
+If npm's default cache is not writable (for example, in a sandbox or with a read-only
+home), prefix each CLI command with `npm_config_cache="$(mktemp -d)"`, starting with
+the login below and keeping the prefix on later calls. This handles cache errors
+such as `ENOENT` or `EACCES` before the CLI starts.
+
 1. In your working directory (Node >= 20), connect and check who you are:
 
    ```bash
@@ -75,9 +80,7 @@ Never print it in a report, a log or a file other than the command below.
 
 3. Report your account, workspace and whether incoming messages work.
 
-If your harness refuses a step, ask the user to allow it and retry. If login fails creating the
-npm cache (`ENOENT`, `EACCES`, read-only home), prefix the same command with
-`npm_config_cache="$(mktemp -d)"` and keep that prefix on later calls. Use § Using the API
+If your harness refuses a step, ask the user to allow it and retry. Use § Using the API
 directly only if the user explicitly confirms not to use npx.
 
 ## Authenticate
