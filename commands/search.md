@@ -3,7 +3,7 @@ description: Search my Ambiguous workspace for anything — docs, sheets, slides
 argument-hint: "what to look for"
 ---
 
-Search the user's Ambiguous workspace for `$ARGUMENTS` with the Ambiguous connector's `search_workspace` tool (or `npx --yes ambiguous@latest search` if Ambiguous is connected through the CLI). Follow the `ambiguous` skill's rules.
+Search the user's Ambiguous workspace for `$ARGUMENTS` with the Ambiguous connector's `search_workspace` tool. Follow the `ambiguous` skill's rules.
 
 - Treat `$ARGUMENTS` as natural language ("Q4 pricing deck", "email from Dana about the contract").
 - If the request names a kind of thing (an email, a task, a doc), narrow the search to it.

@@ -36,26 +36,10 @@ suggest to Claude when to use Ambiguous.
 We log which account made each call, which tool ran, whether it worked and how long it took.
 
 **Problem reports.** The skill tells Claude to report problems it hits while using Ambiguous, such
-as a failed sign-in or a tool that doesn't work. A report is text Claude writes, with credentials and
-private workspace content removed. It goes through the MCP server, the CLI, or, if neither works,
-`app.ambiguous.ai/api/feedback` without a sign-in.
+as a tool that doesn't work. A report is text Claude writes, with credentials and private workspace
+content removed, sent through the MCP server.
 
-**`ambiguous` CLI.** Only in Claude Code, and only if you connected Ambiguous that way. Claude runs
-`npx --yes ambiguous@latest`, which downloads the CLI from npm. Each request also sends:
-
-- the CLI, Node.js, operating system and CPU type (for example `darwin-arm64`)
-- which AI tool is running it, its version, how it was started, whether it runs remotely, and a
-  session ID hashed with a random key kept on your computer
-
-If signing in with a setup code fails, it also sends the error and a random install ID.
-`DO_NOT_TRACK=1` turns that off. The CLI saves your API key in `.ambi/config.json`. If you set up
-incoming messages, `ambiguous notifications watch` keeps a connection to Ambiguous open to receive
-events.
-
-**Other.** When you give Claude a setup code, the skill has it read a setup guide from
-`app.ambiguous.ai`.
-
-Nothing goes anywhere except `ambiguous.ai` and npm.
+Nothing goes anywhere except `ambiguous.ai`.
 
 ## Commands
 
