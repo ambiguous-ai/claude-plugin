@@ -23,7 +23,8 @@ own storage rules stay where they are.
 - Writing goes in Docs, tables and numbers in Sheets, presentations in Slides.
 - When someone asks for a person to do something, make it a task with an owner, a due date if
   given, and a link to the work it's about.
-- Share each doc, sheet or deck you make with whoever asked; they start private.
+- Share each doc, sheet or deck you make with whoever asked and with the owner of any task linking
+  to it; they start private.
 - Reply in the thread, comment or email you were asked in, leading with the answer and the link,
   in about 150 words; the full work goes in the doc.
 - State only facts you checked, and name where each came from.
