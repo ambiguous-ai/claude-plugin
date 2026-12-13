@@ -35,9 +35,9 @@ suggest to Claude when to use Ambiguous.
 
 We log which account made each call, which tool ran, whether it worked and how long it took.
 
-**Problem reports.** The skill tells Claude to report problems it hits while using Ambiguous, such
-as a tool that doesn't work. A report is text Claude writes, with credentials and private workspace
-content removed, sent through the MCP server.
+**Problem reports.** If an Ambiguous tool fails, Claude offers to report it, and sends a report only
+if you agree. A report is text Claude writes, with credentials and private workspace content
+removed, sent through the MCP server.
 
 Nothing goes anywhere except `ambiguous.ai`.
 
